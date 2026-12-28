@@ -1,0 +1,21 @@
+# Assina o instalador que está em pacote/ e publica o lançamento que o app consulta.
+name: Publicar
+on:
+  push:
+    branches: [main]
+    paths: ["pacote/versao.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assinar e publicar
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.CHAVE_PRIVADA }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.SENHA_DA_CHAVE }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash publicar.sh
