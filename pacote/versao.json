@@ -1,0 +1,10 @@
+{
+ "versao": "2.2.0",
+ "notas": [
+  "O app avisa quando há versão nova e se atualiza com um clique",
+  "Árvores corrigidas: 25 builds e 13 rotas seguem os pontos do guia, um por um",
+  "Passivas que mudam conforme a classe mostram o nome e o efeito certos",
+  "Quando o caminho é aproximado, o app avisa"
+ ],
+ "sha256": "24b5d2b37da4a0aaee1ec565dcd570b11edd0ce934760eb68cbfea8623740341"
+}
