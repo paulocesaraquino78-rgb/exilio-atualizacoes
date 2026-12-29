@@ -1,10 +1,10 @@
 {
- "versao": "2.4.0",
+ "versao": "2.5.0",
  "notas": [
-  "Cada build e rota mostra em que patch do jogo foi conferida e o que mudou nela",
-  "Quando sair um patch novo, o app avisa o que ainda está em revisão",
-  "Rota de veneno da Shadow corrigida: Cobra Lash agora espalha o veneno, não converte",
-  "Armadilhas da Shadow: Detonate só estoura as que estão perto do ponto mirado"
+  "Nova tela \"O que compro agora?\": copie alguns números do jogo e veja qual peça trocar primeiro",
+  "Cada sugestão diz o motivo, o que ler na peça e uma base que seu nível já permite usar",
+  "O Início mostra a sua próxima compra",
+  "Seu progresso continua igual"
  ],
- "sha256": "eb3eb444a2ab116759a4ba53f94d1b9293a7cad4a92506891c3a135cfc48f481"
+ "sha256": "2aab464dec74dafd6c75eb2fce7943075face751e381794ae3c6348814a22df8"
 }
