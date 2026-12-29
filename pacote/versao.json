@@ -1,10 +1,12 @@
 {
- "versao": "2.7.0",
+ "versao": "2.8.0",
  "notas": [
-  "Os nomes de itens, habilidades, passivas, lugares e chefes agora aparecem em português, como no jogo",
-  "Para ver em inglês: Mais, Idioma dos nomes",
-  "A busca acha pelo nome nos dois idiomas",
+  "F6 mostra e esconde o Exílio por cima do jogo, e F7 abre uma busca rápida: digite um item e veja se serve para sua build e onde cai",
+  "A janelinha pode ficar meio transparente",
+  "Se você ligar, o app lê o registro do jogo e marca sozinho suas paradas e seu nível",
+  "Dá para puxar seu personagem com o código do Path of Building",
+  "Para ajustar: Mais, Usar por cima do jogo",
   "Seu progresso continua igual"
  ],
- "sha256": "3d217aaf12bad753ad5d6b909ccb8aa7e6c1315a064c46d4cc818b61bbedba3b"
+ "sha256": "3f04c02eecbac14db16b85ff14386de618f8d0bf05fc0425b70d843d9f5d6c53"
 }
