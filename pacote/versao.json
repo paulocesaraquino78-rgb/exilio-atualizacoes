@@ -1,10 +1,10 @@
 {
- "versao": "2.5.0",
+ "versao": "2.6.0",
  "notas": [
-  "Nova tela \"O que compro agora?\": copie alguns números do jogo e veja qual peça trocar primeiro",
-  "Cada sugestão diz o motivo, o que ler na peça e uma base que seu nível já permite usar",
-  "O Início mostra a sua próxima compra",
+  "Cada build agora se divide em três momentos: primeiros mapas, meio dos mapas e fim do jogo",
+  "A ficha abre no momento do seu personagem e mostra só o que já vale usar",
+  "Uma lista diz o que ainda pode esperar, e por quê",
   "Seu progresso continua igual"
  ],
- "sha256": "2aab464dec74dafd6c75eb2fce7943075face751e381794ae3c6348814a22df8"
+ "sha256": "84af22874ce6b558a66075598b4c202595871f668770d6f16835180c34b0561f"
 }
