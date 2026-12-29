@@ -1,10 +1,10 @@
 {
- "versao": "2.3.0",
+ "versao": "2.4.0",
  "notas": [
-  "Farm: escolha os itens que você quer e veja onde caem, como chegar e o que levar",
-  "Primeiros mapas: o Início mostra uma ação por vez depois da campanha",
-  "Travei, e agora?: ajuda para 14 situações",
-  "Táticas novas para 14 chefes da campanha"
+  "Cada build e rota mostra em que patch do jogo foi conferida e o que mudou nela",
+  "Quando sair um patch novo, o app avisa o que ainda está em revisão",
+  "Rota de veneno da Shadow corrigida: Cobra Lash agora espalha o veneno, não converte",
+  "Armadilhas da Shadow: Detonate só estoura as que estão perto do ponto mirado"
  ],
- "sha256": "49fd0b3ff27d20c5f33bd1fc023ad354d04cd26de0bba37bffb8d89df01c5fda"
+ "sha256": "eb3eb444a2ab116759a4ba53f94d1b9293a7cad4a92506891c3a135cfc48f481"
 }
