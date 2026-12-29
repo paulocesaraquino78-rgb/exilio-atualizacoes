@@ -1,10 +1,10 @@
 {
- "versao": "2.6.0",
+ "versao": "2.7.0",
  "notas": [
-  "Cada build agora se divide em três momentos: primeiros mapas, meio dos mapas e fim do jogo",
-  "A ficha abre no momento do seu personagem e mostra só o que já vale usar",
-  "Uma lista diz o que ainda pode esperar, e por quê",
+  "Os nomes de itens, habilidades, passivas, lugares e chefes agora aparecem em português, como no jogo",
+  "Para ver em inglês: Mais, Idioma dos nomes",
+  "A busca acha pelo nome nos dois idiomas",
   "Seu progresso continua igual"
  ],
- "sha256": "84af22874ce6b558a66075598b4c202595871f668770d6f16835180c34b0561f"
+ "sha256": "3d217aaf12bad753ad5d6b909ccb8aa7e6c1315a064c46d4cc818b61bbedba3b"
 }
