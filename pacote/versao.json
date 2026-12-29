@@ -1,7 +1,10 @@
 {
- "versao": "2.2.1",
+ "versao": "2.3.0",
  "notas": [
-  "39 passivas das rotas ganharam explicação em português"
+  "Farm: escolha os itens que você quer e veja onde caem, como chegar e o que levar",
+  "Primeiros mapas: o Início mostra uma ação por vez depois da campanha",
+  "Travei, e agora?: ajuda para 14 situações",
+  "Táticas novas para 14 chefes da campanha"
  ],
- "sha256": "33a942d42c04dd9363b143e2379dac045f47690aaff4b450a2a4a829bd9ff8d9"
+ "sha256": "49fd0b3ff27d20c5f33bd1fc023ad354d04cd26de0bba37bffb8d89df01c5fda"
 }
